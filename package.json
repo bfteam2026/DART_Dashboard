@@ -1,0 +1,10 @@
+{
+    "name": "dart-dashboard-root",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "postinstall": "npm install --prefix backend && npm install --prefix DARTdashboard_UIup",
+        "build": "npm run build --prefix DARTdashboard_UIup",
+        "start": "npm start --prefix backend"
+    }
+}

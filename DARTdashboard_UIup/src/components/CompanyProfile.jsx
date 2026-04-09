@@ -16,7 +16,7 @@ function CompanyProfile({ corpCode, corpName, globalSearch }) {
     setError(false);
     setData([]);
 
-    axios.get(`http://localhost:3001/api/company_all?corp_code=${corpCode}&year=${year}&reprt_code=${quarter}&fs_div=OFS`)
+    axios.get(`/api/company_all?corp_code=${corpCode}&year=${year}&reprt_code=${quarter}&fs_div=OFS`)
       .then(res => {
         if (res.data && res.data.data) {
           setData(res.data.data);
