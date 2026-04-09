@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.json());
 
 const DART_API_KEY = "cab55bc55fe7483099eddb56af81d89360ba34f5";
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 
 // 회사 코드 매핑
 const CORPORATIONS = {
